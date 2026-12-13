@@ -1,5 +1,7 @@
 # Projeto Quiz: Lançamento COPÉPODES ULTRA CONCENTRADO
 
+Quiz de campanha do lançamento Copépodes Ultra Concentrado, com pontuação e bilhete premiado para engajar a comunidade do aquarismo marinho.
+
 Este repositório contém o protótipo arquitetural e visual desenvolvido para a validação da nova campanha da **Academia do Aquário**.
 
 O objetivo central do projeto é integrar um sistema de **Quiz interativo** à plataforma de e-commerce.
